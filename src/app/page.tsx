@@ -33,11 +33,27 @@ export default function HomePage() {
           PROFILE.instagramUrl,
           'https://ayotegal.com',
         ],
-        alumniOf: {
-          '@type': 'CollegeOrUniversity',
-          name: PROFILE.education.school,
-          alternateName: 'UNU Yogyakarta',
-          url: 'https://unu-jogja.ac.id',
+        alumniOf: [
+          {
+            '@type': 'CollegeOrUniversity',
+            name: PROFILE.education.school,
+            alternateName: 'UNU Yogyakarta',
+            url: 'https://unu-jogja.ac.id',
+          },
+          {
+            '@type': 'EducationalOrganization',
+            name: 'SMK Negeri 1 Bumijawa',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Kabupaten Tegal',
+              addressRegion: 'Jawa Tengah',
+              addressCountry: 'ID',
+            },
+          },
+        ],
+        memberOf: {
+          '@type': 'Organization',
+          name: 'Himpunan Mahasiswa Informatika (HMP Informatika) UNU Yogyakarta',
         },
         worksFor: {
           '@type': 'Organization',
@@ -45,6 +61,7 @@ export default function HomePage() {
         },
         award: [
           'Top 6 Pemenang Sayembara Desain Logo HUT ke-425 Kabupaten Tegal 2025 (Kategori Umum mewakili UNU Yogyakarta)',
+          'Delegasi Python Conference (PyCon) APAC 2024 Yogyakarta',
         ],
         knowsAbout: [
           'Fullstack Web Development',
@@ -53,9 +70,12 @@ export default function HomePage() {
           'TypeScript',
           'Tailwind CSS',
           'Laravel',
+          'Expo React Native',
           'Flutter',
           'Internet of Things (IoT)',
           'ESP32',
+          'Data Provenance & Cryptography',
+          'Multimedia & Visual Communication',
         ],
         address: {
           '@type': 'PostalAddress',
@@ -158,7 +178,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {AWARDS_AND_PUBLICATIONS.map((award) => (
               <div
                 key={award.id}

@@ -6,8 +6,8 @@ import { playPhotoShimmerSound } from '@/lib/audio';
 const CLASSES = {
   about: {
     wrap: 'ab-tilt',
-    inner: 'ab-tilt-in',
-    glare: 'ab-glare',
+    inner: 'ab-pc',
+    glare: 'ab-pc-glare',
   },
   project: {
     wrap: 'pj-tilt',
@@ -101,7 +101,9 @@ export function PhotoTilt({
     >
       <div className={cls.inner}>
         {children}
-        <span aria-hidden="true" className={cls.glare} />
+        {variant === 'project' && (
+          <span aria-hidden="true" className={cls.glare} />
+        )}
       </div>
     </div>
   );
