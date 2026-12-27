@@ -375,6 +375,7 @@ export const PROFILE = {
       },
       stack: ['HTML5', 'CSS3', 'JavaScript', 'PWA', 'Local SEO'],
       repoUrl: 'https://github.com/Reyyy-05/serenade',
+      liveUrl: 'https://serenade-weld.vercel.app/',
       featured: true,
     },
     {
@@ -638,7 +639,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     },
     type: 'WORK',
     logo: '/images/experience/nirana.jpg',
-    photo: '/images/projects/bandanaira-cloud.webp',
+    photo: '/images/projects/bandanaira-live-sejarah.webp',
     bullets: {
       id: [
         'Mengembangkan modul CMS Konten Komunitas (CommunityLiteracyHub.tsx, 5 endpoint REST API, dan 6-Point Quality Checklist) pada platform produksi Banda Smart Tourism (bandanaira.cloud) serta merancang integrasi Perpustakaan Digital bersama Prodi Sejarah Universitas Banda Naira (UBN).',
@@ -1024,11 +1025,12 @@ export const PROJECTS: ProjectItem[] = [
         'Local MSME directory, 3T cellular signal mapping, and 360-degree panorama assets for virtual tours.',
       ],
     },
-    cover: '/images/projects/bandanaira-cloud.webp',
+    cover: '/images/projects/bandanaira-live-wisata.webp',
     gallery: [
-      '/images/projects/bandanaira-cloud.webp',
-      '/images/projects/bandanaira-istana-mini.jpg',
-      '/images/projects/bandanaira-belgica.jpg',
+      '/images/projects/bandanaira-live-wisata.webp',
+      '/images/projects/bandanaira-live-sejarah.webp',
+      '/images/projects/bandanaira-live-peta.webp',
+      '/images/projects/bandanaira-live-hero.webp',
     ],
     urlDisplay: 'bandanaira.cloud',
     liveUrl: 'https://bandanaira.cloud/',
@@ -1074,12 +1076,14 @@ export const PROJECTS: ProjectItem[] = [
         'Paired with DESIGN.md guidelines and an SEO plus Instagram growth playbook for @official.serenade.',
       ],
     },
-    cover: '/images/projects/serenade-bandaneira.jpg',
+    cover: '/images/projects/serenade-live-hero.webp',
     gallery: [
-      '/images/projects/serenade-bandaneira.jpg',
+      '/images/projects/serenade-live-hero.webp',
+      '/images/projects/serenade-live-menu.webp',
       '/images/projects/serenade-cup-3d.webp',
     ],
-    urlDisplay: 'github.com/Reyyy-05/serenade',
+    urlDisplay: 'serenade-weld.vercel.app',
+    liveUrl: 'https://serenade-weld.vercel.app/',
     repoUrl: 'https://github.com/Reyyy-05/serenade',
     tech: [
       { name: 'HTML', icon: '/skills/html5.webp' },
