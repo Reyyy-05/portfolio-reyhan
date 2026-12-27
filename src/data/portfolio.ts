@@ -100,8 +100,8 @@ export const PROFILE = {
   lastName: 'Albar Fahryan',
   nim: '231111013',
   semester: {
-    id: 'Semester 6 · Angkatan 2023',
-    en: '6th Semester · Class of 2023',
+    id: 'Semester 7 · Angkatan 2023',
+    en: '7th Semester · Class of 2023',
   },
   handle: 'Reyyy-05',
   instagramHandle: '@reyhanalbar_05',
@@ -148,14 +148,14 @@ export const PROFILE = {
   aboutBio: {
     id: [
       'Saya Reyhan Albar Fahryan, mahasiswa S1 Informatika (NIM 231111013, Angkatan 2023) di Universitas Nahdlatul Ulama Yogyakarta yang berasal dari Bumijawa, Kabupaten Tegal. Perjalanan saya di dunia teknologi berawal dari pendidikan kejuruan Multimedia di SMK Negeri 1 Bumijawa (2020–2023), yang membentuk kepekaan desain visual, sinematografi, dan komunikasi digital sebelum saya mendalami arsitektur perangkat lunak, basis data, dan sistem tertanam di bangku perkuliahan.',
-      'Di ranah rekayasa web full-stack, saya terbiasa membangun produk digital dari nol hingga siap produksi—mulai dari perancangan skema database, pembuatan REST API, antarmuka pengguna yang presisi, hingga penulisan dokumentasi teknis (PRD/SRS). Saat ini saya aktif menjalani peran sebagai Web Development Intern di Creativemu Academy, serta telah merancang berbagai platform seperti IMGN Concept Web Catalog (Next.js & Supabase PostgreSQL), sistem enterprise KAI-SIPKP (manajemen pengaduan pelanggan dengan otomatisasi dokumen PDF & RBAC), Adhimix Portal, dan kolaborasi showcase agensi kreatif Kairav Studio (Astro & GSAP).',
-      'Ketertarikan saya juga merentang ke pengembangan aplikasi mobile, Internet of Things (IoT), dan integritas data. Saya mengembangkan aplikasi mobile pembelajaran Biologi SMA (BioLearn) dan sistem tata kelola kegiatan masjid berbasis peran (MasjidFlow) dengan Expo React Native & Zustand; merancang ekosistem cerdas NIRANA dan smart food dehydrator BananaTech berbasis mikrokontroler ESP32, Python, dan Flutter; menyusun proposal inovasi teknologi pertanian untuk Kelompok Tani Gunung Guntur 1; hingga membangun prototipe kriptografi SHA-256 StatProv untuk verifikasi integritas dataset statistik yang terinspirasi langsung dari pengalaman saya sebagai Petugas Lapangan Sensus Ekonomi Badan Pusat Statistik (BPS).',
+      'Di ranah rekayasa web full-stack, saya terbiasa membangun produk digital dari nol hingga siap produksi, mulai dari perancangan skema database, pembuatan REST API, antarmuka pengguna yang presisi, hingga penulisan dokumentasi teknis (PRD/SRS). Saat ini saya aktif menjalani peran sebagai Web Development Intern di Creativemu Academy, baru saja menuntaskan pengabdian Living Labs Nasional Banda Neira 2026 dengan mengembangkan ekosistem Banda Smart Tourism (bandanaira.cloud), website Serenade Banda Neira, platform mobilitas kepulauan YOJEK, portal Next.js 16 Desa Cawitali, serta berbagai sistem sebelumnya seperti IMGN Concept Web Catalog, KAI-SIPKP enterprise, Adhimix Portal, dan Kairav Studio.',
+      'Ketertarikan saya juga merentang ke pengembangan aplikasi mobile, Internet of Things (IoT), integritas data, dan AI terapan. Saya mengembangkan aplikasi mobile pembelajaran Biologi SMA (BioLearn) dan sistem tata kelola kegiatan masjid berbasis peran (MasjidFlow) dengan Expo React Native & Zustand; membangun chatbot AI berbasis RAG untuk petani cabai muda (CabAi) menggunakan Ollama, ChromaDB, dan Streamlit; merancang ekosistem cerdas NIRANA dan smart food dehydrator BananaTech berbasis ESP32, Python, dan Flutter; menyusun proposal inovasi pertanian cerdas untuk Kelompok Tani Gunung Guntur 1; hingga membangun prototipe kriptografi SHA-256 StatProv yang terinspirasi dari pengalaman lapangan sebagai Petugas Sensus Ekonomi BPS.',
       'Di luar penulisan kode, saya aktif berkontribusi sebagai Staf Multimedia di Himpunan Mahasiswa Informatika (HMP Informatika) UNU Yogyakarta, memiliki rekam jejak magang sebagai Content Creator Intern di ExpertFarmer.id, serta hadir sebagai peserta Python Conference (PyCon) APAC 2024 dan BlueSense Blockchain Hackathon. Konsistensi memadukan riset identitas lokal dan desain komunikasi visual juga mengantarkan karya saya terpilih sebagai Top 6 Pemenang Terbaik Sayembara Desain Logo HUT ke-425 Kabupaten Tegal ("Tegal Luwih Apik") tingkat nasional tahun 2025.',
     ],
     en: [
       'I am Reyhan Albar Fahryan, an undergraduate Informatics student (Student ID 231111013, Class of 2023) at Universitas Nahdlatul Ulama Yogyakarta, originally from Bumijawa, Tegal Regency. My journey into technology began during my vocational studies in Multimedia at SMK Negeri 1 Bumijawa (2020–2023), which shaped a strong foundation in visual storytelling, graphic design, and digital media before I dove deep into software engineering, relational databases, and embedded systems at university.',
-      'In full-stack web engineering, I enjoy building digital products from the ground up—spanning database schema design, backend APIs, high-contrast responsive interfaces, and comprehensive technical documentation (PRD/SRS). I currently serve as a Web Development Intern at Creativemu Academy and have engineered production systems including the IMGN Concept Web Catalog (Next.js & Supabase PostgreSQL), the KAI-SIPKP enterprise complaint management platform (with automated PDF report generation and RBAC), Adhimix Portal, and the collaborative Kairav Studio agency showcase (Astro & GSAP).',
-      'Beyond the browser, I actively build cross-platform mobile apps, IoT hardware systems, and data integrity tools. I developed the BioLearn high school biology EdTech app and the MasjidFlow role-based mosque management app with Expo React Native and Zustand; engineered the NIRANA smart ecosystem and BananaTech IoT food dehydrator with ESP32, Python, and Flutter; authored smart-farming IoT proposals for Kelompok Tani Gunung Guntur 1; and created StatProv—a client-side SHA-256 dataset provenance system inspired by my field experience as an Economic Census Enumerator for Statistics Indonesia (BPS).',
+      'In full-stack web engineering, I build digital products from the ground up, spanning database schema design, backend APIs, high-contrast responsive interfaces, and structured technical documentation (PRD/SRS). Alongside serving as a Web Development Intern at Creativemu Academy, I recently completed the 2026 Banda Neira National Living Labs program, building the Banda Smart Tourism platform (bandanaira.cloud), the Serenade Banda Neira hospitality site, the YOJEK island mobility platform, and the Next.js 16 Desa Cawitali public portal, in addition to prior production work on IMGN Concept Web Catalog, KAI-SIPKP, Adhimix Portal, and Kairav Studio.',
+      'Beyond standard web apps, I work across cross-platform mobile, IoT hardware, data integrity, and applied AI. I developed the BioLearn high school biology EdTech app and the MasjidFlow role-based mosque management app with Expo React Native and Zustand; built CabAi, a local RAG chatbot for young chili farmers using Ollama, ChromaDB, and Streamlit; engineered the NIRANA smart ecosystem and BananaTech IoT dehydrator with ESP32, Python, and Flutter; authored smart-farming proposals for Kelompok Tani Gunung Guntur 1; and created StatProv, a client-side SHA-256 dataset provenance tool inspired by my field work as an Economic Census Enumerator for Statistics Indonesia (BPS).',
       'Alongside software development, I serve as Multimedia Staff at the Informatics Student Association (HMP Informatika) at UNU Yogyakarta, previously interned as a Content Creator at ExpertFarmer.id, and participated in Python Conference (PyCon) APAC 2024 as well as the BlueSense Web3 Hackathon. Bridging visual identity research with design execution also led to my selection as a Top 6 National Winner in the 425th Tegal Regency Anniversary Logo Competition ("Tegal Luwih Apik") in 2025.',
     ],
   },
@@ -167,8 +167,8 @@ export const PROFILE = {
       en: 'Bachelor of Informatics (ID 231111013) · 2023 — Present',
     },
     gpa: {
-      id: 'Semester 6 · IPK 3.75 / 4.00',
-      en: '6th Semester · GPA 3.75 / 4.00',
+      id: 'Semester 7 · IPK 3.75 / 4.00',
+      en: '7th Semester · GPA 3.75 / 4.00',
     },
     desc: {
       id: 'Mendalami Rekayasa Perangkat Lunak (RPL), Pengembangan Web Full-Stack & Mobile, Sistem Tertanam (IoT), Sistem Basis Data, Interaksi Manusia & Komputer (HCI), serta Integritas Data. Aktif sebagai Pengurus/Staf Multimedia HMP Informatika UNU Yogyakarta.',
@@ -188,8 +188,8 @@ export const PROFILE = {
         en: 'B.Sc. in Informatics (ID: 231111013)',
       },
       period: {
-        id: '2023 — Sekarang (Semester 6)',
-        en: '2023 — Present (6th Semester)',
+        id: '2023 — Sekarang (Semester 7)',
+        en: '2023 — Present (7th Semester)',
       },
       badge: {
         id: 'IPK 3.75 / 4.00',
@@ -261,20 +261,20 @@ export const PROFILE = {
       { label: 'Identitas Akademik', value: 'NIM 231111013 · S1 Informatika UNU Yogyakarta' },
       { label: 'Domisili Saat Ini', value: 'Bantul / Sleman, D.I. Yogyakarta' },
       { label: 'Daerah Asal', value: 'Bumijawa, Kabupaten Tegal, Jawa Tengah' },
-      { label: 'Peran Saat Ini', value: 'Web Dev Intern @ Creativemu Academy' },
+      { label: 'Peran Saat Ini', value: 'Web Dev Intern @ Creativemu · Labsos Banda Neira 2026' },
       { label: 'Organisasi Kampus', value: 'Staf Multimedia @ HMP Informatika UNUYO' },
       { label: 'Bahasa', value: 'Indonesia (Native) · Inggris (Professional Working)' },
-      { label: 'Repositori Publik', value: '19+ Proyek Open-Source & Produk di @Reyyy-05' },
+      { label: 'Repositori Publik', value: '22+ Proyek Open-Source & Produk di @Reyyy-05' },
     ],
     en: [
       { label: 'Full Name', value: 'Reyhan Albar Fahryan' },
       { label: 'Academic ID', value: 'NIM 231111013 · Informatics at UNU Yogyakarta' },
       { label: 'Current Base', value: 'Bantul / Sleman, D.I. Yogyakarta, ID' },
       { label: 'Hometown', value: 'Bumijawa, Tegal Regency, Central Java' },
-      { label: 'Current Role', value: 'Web Dev Intern @ Creativemu Academy' },
+      { label: 'Current Role', value: 'Web Dev Intern @ Creativemu · Banda Neira Living Labs 2026' },
       { label: 'Campus Org', value: 'Multimedia Staff @ HMP Informatika UNUYO' },
       { label: 'Languages', value: 'Indonesian (Native) · English (Professional Working)' },
-      { label: 'Public Repositories', value: '19+ Open-Source & Product Repos at @Reyyy-05' },
+      { label: 'Public Repositories', value: '22+ Open-Source & Product Repos at @Reyyy-05' },
     ],
   },
   focusPillars: [
@@ -294,7 +294,7 @@ export const PROFILE = {
         en: 'Architecting end-to-end web applications with Next.js App Router, TypeScript, Laravel, and PostgreSQL/Supabase. Focused on modular code, Row-Level Security (RLS), automated PDF reporting, and low-latency queries.',
       },
       stack: ['Next.js', 'TypeScript', 'Laravel', 'Supabase', 'PostgreSQL', 'Prisma ORM', 'Tailwind CSS', 'Astro'],
-      projects: ['IMGN Concept Catalog', 'KAI-SIPKP Enterprise', 'Adhimix Portal', 'Creativemu Bootcamp', 'Kairav Studio'],
+      projects: ['Banda Smart Tourism', 'Serenade Banda Neira', 'YOJEK', 'Desa Cawitali', 'IMGN Concept Catalog', 'KAI-SIPKP Enterprise'],
     },
     {
       id: 'mobile-mvp',
@@ -330,7 +330,7 @@ export const PROFILE = {
         en: 'Bridging physical ESP32 microcontroller sensors to the cloud for agrotech, verifying public statistical datasets via client-side SHA-256 cryptographic hashing, and exploring MediaPipe/OpenCV computer vision.',
       },
       stack: ['ESP32', 'Python', 'C++', 'Web Crypto SHA-256', 'MediaPipe & OpenCV', 'Sensor Telemetry'],
-      projects: ['NIRANA IoT', 'StatProv Provenance', 'BananaTech Dehydrator', 'SignToVoice AI', 'Property Price ML'],
+      projects: ['CabAi RAG Chatbot', 'NIRANA IoT', 'StatProv Provenance', 'BananaTech Dehydrator', 'SignToVoice AI'],
     },
     {
       id: 'multimedia-comm',
@@ -352,6 +352,78 @@ export const PROFILE = {
     },
   ] as FocusPillarItem[],
   repositoryArchive: [
+    {
+      name: 'Bandanaira.com',
+      title: 'Banda Digital Ecosystem (bandanaira.cloud)',
+      category: { id: 'Smart Tourism & WebGIS', en: 'Smart Tourism & WebGIS' },
+      desc: {
+        id: 'Platform digital terintegrasi Kepulauan Banda (Living Labs 2026) mencakup CMS konten sejarah-budaya warga, pemetaan spasial PostGIS, repositori riset UBN, dan ketertelusuran komoditas rempah.',
+        en: 'Integrated Banda Islands digital platform (Living Labs 2026) featuring a community heritage CMS, PostGIS spatial mapping, UBN research repository, and spice supply-chain traceability.',
+      },
+      stack: ['FastAPI', 'React 18', 'TypeScript', 'PostgreSQL/PostGIS', 'Docker'],
+      repoUrl: 'https://github.com/Syahidlahmady/Bandanaira.com',
+      liveUrl: 'https://bandanaira.cloud/',
+      featured: true,
+    },
+    {
+      name: 'serenade',
+      title: 'Serenade Banda Neira (Evening Espresso & Bistro)',
+      category: { id: 'Web Hospitality', en: 'Hospitality Web' },
+      desc: {
+        id: 'Website resmi kafe espresso dan bistro di Dwi Warna, Banda Neira dengan tipografi editorial, dukungan PWA manifest, optimasi SEO lokal, dan strategi konten Instagram.',
+        en: 'Official web showcase for an evening espresso bar and bistro in Dwi Warna, Banda Neira featuring editorial typography, PWA manifest support, local SEO, and Instagram strategy.',
+      },
+      stack: ['HTML5', 'CSS3', 'JavaScript', 'PWA', 'Local SEO'],
+      repoUrl: 'https://github.com/Reyyy-05/serenade',
+      featured: true,
+    },
+    {
+      name: 'yojek',
+      title: 'YOJEK Hyperlocal Mobility & Banda Research Platform',
+      category: { id: 'Platform Mobilitas 3T', en: 'Hyperlocal Mobility' },
+      desc: {
+        id: 'Monorepo platform layanan transportasi darat-laut, direktori warung, dan jembatan QRIS-tunai untuk Kepulauan Banda berbasis Fastify 5, React 18, PostgreSQL, dan basis data riset 11 pulau.',
+        en: 'Monorepo platform for inter-island boat/ojek mobility, local eatery discovery, and QRIS-to-cash workflows in Banda Neira powered by Fastify 5, React 18, PostgreSQL, and 11-island field research.',
+      },
+      stack: ['React 18', 'TypeScript', 'Fastify 5', 'PostgreSQL', 'Docker'],
+      repoUrl: 'https://github.com/Reyyy-05/yojek',
+      featured: true,
+    },
+    {
+      name: 'cawitali',
+      title: 'Website Resmi Desa Cawitali (Next.js 16)',
+      category: { id: 'Portal Pemerintahan Desa', en: 'Civic Web Portal' },
+      desc: {
+        id: 'Portal resmi Desa Cawitali, Bumijawa, Tegal untuk informasi publik, layanan administrasi digital, wisata alam kaki Gunung Slamet, dan transparansi APBDes berbasis Next.js 16 dan React 19.',
+        en: 'Official civic portal for Desa Cawitali, Tegal delivering public info, digital citizen services, nature tourism, and village budget (APBDes) transparency on Next.js 16 and React 19.',
+      },
+      stack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'Three.js'],
+      repoUrl: 'https://github.com/Reyyy-05/cawitali',
+      featured: true,
+    },
+    {
+      name: 'CabAi',
+      title: 'CabAi: RAG AI Chatbot untuk Petani Cabai Muda',
+      category: { id: 'AI & RAG AgriTech', en: 'AI & RAG AgriTech' },
+      desc: {
+        id: 'Chatbot pendamping budidaya cabai berbasis Retrieval-Augmented Generation (Ollama Qwen 2.5, ChromaDB, SentenceTransformers, Streamlit) dengan capaian 85% retrieval hit rate dan 100% anti-halusinasi pada 25 uji benchmark.',
+        en: 'Retrieval-Augmented Generation (RAG) virtual assistant for young chili farmers using Ollama Qwen 2.5, ChromaDB, SentenceTransformers, and Streamlit, achieving 85% retrieval hit rate and 100% groundedness across 25 benchmark queries.',
+      },
+      stack: ['Python', 'Ollama Qwen 2.5', 'ChromaDB', 'SentenceTransformers', 'Streamlit'],
+      repoUrl: 'https://github.com/Reyyy-05',
+      featured: true,
+    },
+    {
+      name: 'ecc-challenge-2026',
+      title: 'ECC Future Quest RPG',
+      category: { id: 'Game Web & EdTech', en: 'Web Game & EdTech' },
+      desc: {
+        id: 'Game web RPG interaktif 2D berbasis Phaser 3, React 18, TypeScript, dan Supabase dengan tileset 32x32 untuk tantangan edukasi dan eksplorasi misi interaktif.',
+        en: 'Interactive 2D web RPG built with Phaser 3, React 18, TypeScript, and Supabase using 32x32 RPG tilesets for gamified learning quests.',
+      },
+      stack: ['Phaser 3', 'React 18', 'TypeScript', 'Vite', 'Supabase'],
+      repoUrl: 'https://github.com/JurisDataNerd/ecc-challenge-2026',
+    },
     {
       name: 'kai-sipkp',
       title: 'KAI-SIPKP Enterprise Complaint System',
@@ -547,6 +619,40 @@ export const PROFILE = {
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
+    id: 'labsos-bandaneira',
+    role: {
+      id: 'Content Manager, CMS Developer & Community Engagement',
+      en: 'Content Manager, CMS Developer & Community Engagement',
+    },
+    org: {
+      id: 'Living Labs Nasional Banda Neira · UNU Yogyakarta × UGM × UBN',
+      en: 'Banda Neira National Living Labs · UNU Yogyakarta × UGM × UBN',
+    },
+    period: {
+      id: 'Okt 2026 - Des 2026',
+      en: 'Oct 2026 - Dec 2026',
+    },
+    duration: {
+      id: '3 Bulan (MBKM 20 SKS)',
+      en: '3 Months (20 Credits)',
+    },
+    type: 'WORK',
+    logo: '/images/experience/nirana.jpg',
+    photo: '/images/projects/bandanaira-cloud.webp',
+    bullets: {
+      id: [
+        'Mengembangkan modul CMS Konten Komunitas (CommunityLiteracyHub.tsx, 5 endpoint REST API, dan 6-Point Quality Checklist) pada platform produksi Banda Smart Tourism (bandanaira.cloud) serta merancang integrasi Perpustakaan Digital bersama Prodi Sejarah Universitas Banda Naira (UBN).',
+        'Melaksanakan pemetaan lapangan lintas 6 pulau (Neira, Banda Besar/Lonthoir, Pulau Ay, Pulau Syahrir, Pulau Hatta, dan Pulau Rhun), mencakup survei kualitas jaringan telekomunikasi, pengambilan foto panorama 360 derajat, dan pendaftaran jalur lokal ke Google Maps.',
+        'Menyelenggarakan edukasi Literasi Internet Positif bagi siswa SD Kecil Pulau Syahrir, mendokumentasikan konservasi adat Buka Sasi Laut Pulau Hatta bersama UBN, serta mengelola kanal dokumentasi resmi @labsos.bandaneira26.',
+      ],
+      en: [
+        'Built the Community Content Management System (CommunityLiteracyHub.tsx, 5 REST API endpoints, and a 6-Point Quality Checklist) on the production Banda Smart Tourism platform (bandanaira.cloud) and co-designed a tiered Digital Library repository with Universitas Banda Naira (UBN).',
+        'Conducted multi-island field mapping across 6 islands (Neira, Banda Besar/Lonthoir, Ay, Syahrir, Hatta, and Rhun), covering cellular signal audits, 360-degree virtual tour photography, and local road mapping on Google Maps.',
+        'Delivered Internet Positif digital literacy sessions at SD Kecil Pulau Syahrir, documented the Pulau Hatta Buka Sasi marine conservation harvest alongside UBN researchers, and managed official documentation channels at @labsos.bandaneira26.',
+      ],
+    },
+  },
+  {
     id: 'creativemu',
     role: {
       id: 'Web Development Intern',
@@ -567,7 +673,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     type: 'WORK',
     current: true,
     logo: '/images/experience/creativemu.png',
-    photo: '/images/projects/Landingpage-LaravelBootcampt.png',
+    photo: '/images/projects/bootcamp-landing.png',
     bullets: {
       id: [
         'Mengembangkan platform web pembelajaran dan landing page interaktif untuk program intensif Laravel Bootcamp serta modernisasi situs agensi menggunakan Next.js, Laravel, Tailwind CSS, dan MySQL.',
@@ -754,6 +860,32 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const AWARDS_AND_PUBLICATIONS: PublicationAwardItem[] = [
   {
+    id: 'labsos-nasional-banda-2026',
+    title: {
+      id: 'Delegasi Terpilih Laboratorium Sosial (Labsos) Nasional 2026: Kepulauan Banda Neira',
+      en: 'Selected National Delegate: 2026 Banda Neira Living Labs (National Social Laboratory)',
+    },
+    issuer: {
+      id: 'DPM Labsos UNU Yogyakarta × Living Labs FISIPOL UGM × Universitas Banda Naira',
+      en: 'UNU Yogyakarta DPM Labsos × UGM FISIPOL Living Labs × Universitas Banda Naira',
+    },
+    year: '2026',
+    category: {
+      id: 'Pengabdian & Riset Nasional 20 SKS',
+      en: 'National Applied Research & Community Program',
+    },
+    badge: {
+      id: 'Tim NIRANA · 6 Pulau Maluku Tengah',
+      en: 'Team NIRANA · 6 Islands, Central Maluku',
+    },
+    summary: {
+      id: 'Terpilih sebagai salah satu dari 9 mahasiswa delegasi lintas fakultas UNU Yogyakarta dalam kolaborasi konsorsium 5 universitas di Kepulauan Banda Neira, menghasilkan platform bandanaira.cloud, peta jaringan 3T, dan dokumentasi riset 17 tokoh pemangku kepentingan.',
+      en: 'Selected among 9 cross-faculty delegates from UNU Yogyakarta in a 5-university consortium in the Banda Islands, shipping bandanaira.cloud, 3T telecom infrastructure maps, and field research across 17 local stakeholders.',
+    },
+    url: 'https://bandanaira.cloud/',
+    sourceLabel: 'bandanaira.cloud',
+  },
+  {
     id: 'hut-tegal-425',
     title: {
       id: 'Pemenang 6 Terbaik Sayembara Desain Logo HUT ke-425 Kabupaten Tegal ("Tegal Luwih Apik")',
@@ -861,8 +993,200 @@ export const AWARDS_AND_PUBLICATIONS: PublicationAwardItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    slug: 'nirana-iot',
+    slug: 'bandanaira-cloud',
     number: '01',
+    title: 'Banda Smart Tourism (bandanaira.cloud)',
+    role: { id: 'CMS Developer & Content Manager', en: 'CMS Developer & Content Manager' },
+    period: { id: 'Okt 2026 - Des 2026', en: 'Oct 2026 - Dec 2026' },
+    summary: {
+      id: 'Platform digital terpadu Kepulauan Banda (Living Labs 2026) yang menghubungkan peta wisata sejarah 4A, CMS kontribusi artikel warga, integrasi repositori riset Universitas Banda Naira, serta ketertelusuran rantai pasok rempah.',
+      en: 'Integrated Banda Islands digital platform (2026 Living Labs) uniting a 4A heritage tourism map, community article CMS, Universitas Banda Naira research repository, and spice supply-chain traceability.',
+    },
+    problem: {
+      id: 'Informasi situs sejarah, potensi wisata lintas pulau, dan arsip riset lokal Kepulauan Banda sebelumnya tersebar tanpa satu pintu akses yang mudah dikelola oleh akademisi maupun masyarakat setempat di tengah kondisi jaringan 3T.',
+      en: 'Historical records, multi-island tourism data, and local academic research in the Banda Islands were fragmented without a unified portal manageable by local scholars and communities under 3T connectivity constraints.',
+    },
+    solution: {
+      id: 'Mengembangkan ekosistem full-stack berbasis FastAPI, React 18, TypeScript, dan PostgreSQL/PostGIS dengan pemisahan 10 peran akses (Domain Blockchain Rantai Pasok vs Domain Non-Blockchain Smart Tourism & CMS Warga) serta optimasi PWA ringan untuk koneksi kepulauan.',
+      en: 'Engineered a full-stack ecosystem using FastAPI, React 18, TypeScript, and PostgreSQL/PostGIS with strict 10-role access separation (Supply-Chain Blockchain vs Smart Tourism & Community CMS) and lightweight PWA caching for island networks.',
+    },
+    features: {
+      id: [
+        'Community Literacy Hub & CMS artikel sejarah-budaya warga dilengkapi 6-Point Quality Checklist dan moderasi terverifikasi.',
+        'Pemetaan geospasial situs cagar budaya dan fasilitas pariwisata 4A lintas enam pulau berbasis PostGIS.',
+        'Rancangan integrasi Perpustakaan Digital skripsi Prodi Sejarah UBN (skema akses bertingkat abstrak publik vs naskah penuh).',
+        'Katalog UMKM lokal, pemetaan kualitas sinyal 3T, dan aset panorama 360 derajat untuk tur virtual.',
+      ],
+      en: [
+        'Community Literacy Hub & local heritage article CMS with a 6-Point Quality Checklist and verified moderation workflow.',
+        'PostGIS geospatial mapping covering cultural heritage landmarks and 4A tourism amenities across six islands.',
+        'Tiered Digital Library integration blueprint for Universitas Banda Naira History theses (public abstracts vs campus full-text).',
+        'Local MSME directory, 3T cellular signal mapping, and 360-degree panorama assets for virtual tours.',
+      ],
+    },
+    cover: '/images/projects/bandanaira-cloud.webp',
+    gallery: [
+      '/images/projects/bandanaira-cloud.webp',
+      '/images/projects/bandanaira-istana-mini.jpg',
+      '/images/projects/bandanaira-belgica.jpg',
+    ],
+    urlDisplay: 'bandanaira.cloud',
+    liveUrl: 'https://bandanaira.cloud/',
+    repoUrl: 'https://github.com/Syahidlahmady/Bandanaira.com',
+    tech: [
+      { name: 'React', icon: '/skills/react.webp' },
+      { name: 'TypeScript', icon: '/skills/typescript.webp' },
+      { name: 'FastAPI', icon: '/skills/fastapi.webp' },
+      { name: 'Python', icon: '/skills/python.webp' },
+      { name: 'PostgreSQL', icon: '/skills/postgresql.webp' },
+      { name: 'Docker', icon: '/skills/docker.svg' },
+    ],
+  },
+  {
+    slug: 'serenade-bandaneira',
+    number: '02',
+    title: 'Serenade Banda Neira: Espresso & Bistro',
+    role: { id: 'Web Designer & Frontend Engineer', en: 'Web Designer & Frontend Engineer' },
+    period: { id: 'Nov 2026 - Des 2026', en: 'Nov 2026 - Dec 2026' },
+    summary: {
+      id: 'Website resmi Serenade Food & Beverage (@official.serenade), bar espresso senja dan bistro rempah pala di Dwi Warna, Banda Neira dengan tipografi editorial, dukungan PWA, dan optimasi SEO lokal.',
+      en: 'Official web showcase for Serenade Food & Beverage (@official.serenade), an evening espresso bar and nutmeg bistro in Dwi Warna, Banda Neira featuring editorial typography, PWA support, and local SEO.',
+    },
+    problem: {
+      id: 'Pelaku usaha kuliner dan hospitality unggulan di Banda Neira membutuhkan kehadiran web yang cepat diakses di jaringan pulau terbatas sekaligus mempresentasikan menu khas pala, jam operasional, dan karakter ruang dengan kuat.',
+      en: 'Flagship hospitality businesses in Banda Neira needed a fast-loading web presence resilient on low-bandwidth island connections while showcasing signature nutmeg drinks, dining hours, and atmosphere.',
+    },
+    solution: {
+      id: 'Membangun situs statis ringan tanpa beban framework berat menggunakan HTML5 semantik, CSS modern, JavaScript modular, aset WebP terkompresi, manifest PWA, serta struktur metadata Schema.org dan strategi konten Instagram.',
+      en: 'Crafted a zero-bloat static web experience using semantic HTML5, modern CSS, modular JavaScript, compressed WebP assets, PWA manifest, Schema.org metadata, and a paired Instagram discovery strategy.',
+    },
+    features: {
+      id: [
+        'Tipografi editorial (Archivo, Instrument Serif, JetBrains Mono) dan palet warna hangat khas espresso senja Banda.',
+        'Arsitektur ultra-ringan dengan aset visual WebP, PWA webmanifest, sitemap.xml, dan robots.txt siap produksi.',
+        'Katalog menu interaktif minuman kopi, olahan pala khas Banda, serta informasi lokasi dan jam buka harian.',
+        'Dilengkapi dokumen DESIGN.md dan panduan SEO serta strategi integrasi akun @official.serenade.',
+      ],
+      en: [
+        'Editorial typography pairing (Archivo, Instrument Serif, JetBrains Mono) with a warm evening espresso palette.',
+        'Ultra-lightweight delivery with compressed WebP media, PWA manifest, sitemap.xml, and robots.txt.',
+        'Interactive showcase for espresso drinks, signature Banda nutmeg beverages, bistro plates, and operating hours.',
+        'Paired with DESIGN.md guidelines and an SEO plus Instagram growth playbook for @official.serenade.',
+      ],
+    },
+    cover: '/images/projects/serenade-bandaneira.jpg',
+    gallery: [
+      '/images/projects/serenade-bandaneira.jpg',
+      '/images/projects/serenade-cup-3d.webp',
+    ],
+    urlDisplay: 'github.com/Reyyy-05/serenade',
+    repoUrl: 'https://github.com/Reyyy-05/serenade',
+    tech: [
+      { name: 'HTML', icon: '/skills/html5.webp' },
+      { name: 'CSS', icon: '/skills/css.webp' },
+      { name: 'JavaScript', icon: '/skills/javascript.webp' },
+      { name: 'Figma', icon: '/skills/figma.webp' },
+      { name: 'Git', icon: '/skills/git.webp' },
+    ],
+  },
+  {
+    slug: 'yojek-banda',
+    number: '03',
+    title: 'YOJEK: Archipelago Mobility Platform',
+    role: { id: 'Product Researcher & Full-Stack Engineer', en: 'Product Researcher & Full-Stack Engineer' },
+    period: { id: 'Nov 2026 - Des 2026', en: 'Nov 2026 - Dec 2026' },
+    summary: {
+      id: 'Platform monorepo dan basis data riset 11 pulau untuk menjembatani transportasi ojek-perahu antar pulau, ketersediaan warung makan, dan kesenjangan QRIS-tunai di Kepulauan Banda.',
+      en: 'Monorepo platform and 11-island research database addressing fragmented inter-island boat/ojek transport, unpredictable eatery hours, and the QRIS-to-cash gap in the Banda Islands.',
+    },
+    problem: {
+      id: 'Di Kepulauan Banda tidak ada layanan ride-hailing nasional, tarif ojek dan sewa perahu antar pulau tidak terstandar, jam buka warung sulit ditebak, serta wisatawan sering terkendala transaksi QRIS versus uang tunai.',
+      en: 'National ride-hailing apps do not operate in Banda Neira; inter-island boat and ojek fares lack transparency, local eatery hours fluctuate with supply ships, and visitors face a cash-versus-QRIS payment gap.',
+    },
+    solution: {
+      id: 'Merancang monorepo @yojek/web (React 18, Vite, TypeScript) dan @yojek/api (Fastify 5, PostgreSQL/PGlite, Zod, Docker) yang ditopang basis data riset operasional lapangan meliputi geografi 18 negeri, jadwal transportasi maritim, hingga aspek keselamatan KSOP.',
+      en: 'Architected the @yojek/web (React 18, Vite, TypeScript) and @yojek/api (Fastify 5, PostgreSQL/PGlite, Zod, Docker) monorepo grounded in field research across 18 villages, maritime routes, and KSOP safety compliance.',
+    },
+    features: {
+      id: [
+        'Arsitektur monorepo terpisah antara frontend Vite/React dan backend REST API Fastify 5 bervalidasi skema Zod.',
+        'Dukungan migrasi database PostgreSQL/PGlite, skrip impor survei lapangan, serta security secret-scan otomatis.',
+        'Basis data riset mendalam mencakup matriks tarif perahu ketinting/speedboat, ojek darat, UMKM, dan kalender cuaca BMKG.',
+        'Siap containerisasi Docker dengan pengujian otomatis unit dan integrasi untuk API maupun antarmuka web.',
+      ],
+      en: [
+        'Clean monorepo split between a Vite/React frontend and a Zod-validated Fastify 5 REST API backend.',
+        'PostgreSQL and PGlite database migrations, field survey import scripts, and automated secret-scanning hooks.',
+        'Deep field research database covering ketinting/speedboat fares, land transport, local eateries, and BMKG sea-state calendars.',
+        'Dockerized setup backed by automated API and web interface test suites.',
+      ],
+    },
+    cover: '/images/projects/yojek-pelabuhan.jpg',
+    gallery: [
+      '/images/projects/yojek-pelabuhan.jpg',
+      '/images/projects/yojek-dermaga.jpg',
+    ],
+    urlDisplay: 'github.com/Reyyy-05/yojek',
+    repoUrl: 'https://github.com/Reyyy-05/yojek',
+    tech: [
+      { name: 'React', icon: '/skills/react.webp' },
+      { name: 'TypeScript', icon: '/skills/typescript.webp' },
+      { name: 'Node.js', icon: '/skills/nodedotjs.webp' },
+      { name: 'PostgreSQL', icon: '/skills/postgresql.webp' },
+      { name: 'Docker', icon: '/skills/docker.svg' },
+      { name: 'Git', icon: '/skills/git.webp' },
+    ],
+  },
+  {
+    slug: 'desa-cawitali',
+    number: '04',
+    title: 'Website Resmi Desa Cawitali',
+    role: { id: 'Full-Stack Web Developer', en: 'Full-Stack Web Developer' },
+    period: { id: 'Sep 2026', en: 'Sep 2026' },
+    summary: {
+      id: 'Portal informasi publik, layanan administrasi digital, potensi wisata alam kaki Gunung Slamet, dan transparansi APBDes untuk Desa Cawitali, Kabupaten Tegal berbasis Next.js 16 dan React 19.',
+      en: 'Official civic portal for Desa Cawitali, Tegal delivering public information, digital resident services, Mount Slamet nature tourism, and APBDes budget transparency on Next.js 16 and React 19.',
+    },
+    problem: {
+      id: 'Masyarakat desa dan perantau membutuhkan kanal digital resmi yang cepat, informatif, dan transparan untuk mengakses profil pemerintahan desa, layanan surat, potensi wisata, serta rincian anggaran APBDes.',
+      en: 'Village residents and diaspora needed a fast, official digital channel to access governance profiles, administrative procedures, local tourism highlights, and transparent APBDes budget reports.',
+    },
+    solution: {
+      id: 'Membangun ulang arsitektur portal desa modern menggunakan Next.js 16, React 19, TypeScript, Tailwind CSS v4, dan elemen visual Three.js yang dirancang berdasarkan riset langsung kondisi wilayah Desa Cawitali, Kecamatan Bumijawa.',
+      en: 'Engineered a modern village web portal with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and Three.js visuals informed by direct local research in Desa Cawitali, Bumijawa.',
+    },
+    features: {
+      id: [
+        'Halaman profil pemerintahan desa, struktur perangkat desa, dan transparansi data APBDes yang mudah dibaca warga.',
+        'Etalase potensi wisata alam dataran tinggi Bumijawa dan komoditas pertanian unggulan desa.',
+        'Dibangun dengan stack modern Next.js 16 App Router, React 19, Tailwind CSS v4, dan optimasi SEO/OpenGraph.',
+        'Dilengkapi dokumentasi arsitektur lengkap (ARCHITECTURE.md, riset wilayah, dan panduan pengelolaan).',
+      ],
+      en: [
+        'Village governance profiles, official directory, and citizen-friendly APBDes budget transparency views.',
+        'Showcase of Bumijawa highland nature tourism and key local agricultural commodities.',
+        'Built on Next.js 16 App Router, React 19, Tailwind CSS v4, and SEO/OpenGraph metadata.',
+        'Accompanied by complete architecture docs, local field research notes, and maintenance guides.',
+      ],
+    },
+    cover: '/images/projects/desa-cawitali.webp',
+    gallery: [
+      '/images/projects/desa-cawitali.webp',
+      '/images/projects/desa-cawitali-hero.webp',
+    ],
+    urlDisplay: 'github.com/Reyyy-05/cawitali',
+    repoUrl: 'https://github.com/Reyyy-05/cawitali',
+    tech: [
+      { name: 'Next.js', icon: '/skills/nextdotjs.webp', invertDark: true },
+      { name: 'React', icon: '/skills/react.webp' },
+      { name: 'TypeScript', icon: '/skills/typescript.webp' },
+      { name: 'Tailwind CSS', icon: '/skills/tailwindcss.webp' },
+      { name: 'Git', icon: '/skills/git.webp' },
+    ],
+  },
+  {
+    slug: 'nirana-iot',
+    number: '05',
     title: 'NIRANA: Smart IoT & Mobile Ecosystem',
     role: { id: 'Fullstack & IoT Developer', en: 'Fullstack & IoT Developer' },
     period: { id: 'Sep 2025 — Sekarang', en: 'Sep 2025 — Present' },
@@ -911,7 +1235,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: 'creativemu-bootcamp',
-    number: '02',
+    number: '06',
     title: 'Creativemu: Laravel Bootcamp Platform',
     role: { id: 'Web Development Intern', en: 'Web Development Intern' },
     period: { id: 'Feb 2026 — Sekarang', en: 'Feb 2026 — Present' },
@@ -941,14 +1265,14 @@ export const PROJECTS: ProjectItem[] = [
         'Integrated registration and academic consultation flow.',
       ],
     },
-    cover: '/images/projects/Landingpage-LaravelBootcampt.png',
+    cover: '/images/projects/bootcamp-landing.png',
     gallery: [
-      '/images/projects/Landingpage-LaravelBootcampt.png',
+      '/images/projects/bootcamp-landing.png',
       '/images/projects/kairav-studio.png',
     ],
     urlDisplay: 'creativemu.id/laravel-bootcamp',
-    liveUrl: 'https://github.com/Reyyy-05',
-    repoUrl: 'https://github.com/Reyyy-05',
+    liveUrl: 'https://github.com/Reyyy-05/landingpage_bootcamp',
+    repoUrl: 'https://github.com/Reyyy-05/landingpage_bootcamp',
     tech: [
       { name: 'Laravel', icon: '/skills/laravel.webp' },
       { name: 'PHP', icon: '/skills/php.svg' },
@@ -960,7 +1284,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: 'kairav-studio',
-    number: '03',
+    number: '07',
     title: 'Kairav Studio: Creative Digital Agency',
     role: { id: 'Frontend Developer', en: 'Frontend Developer' },
     period: { id: 'Mei 2025 — Agu 2025', en: 'May 2025 — Aug 2025' },
@@ -1007,7 +1331,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: 'imgn-concept',
-    number: '04',
+    number: '08',
     title: 'IMGN Concept: Commercial Web Catalog',
     role: { id: 'Full-Stack Developer', en: 'Full-Stack Developer' },
     period: { id: 'Mei 2025 — Jul 2026', en: 'May 2025 — Jul 2026' },
@@ -1039,7 +1363,7 @@ export const PROJECTS: ProjectItem[] = [
     gallery: [
       '/images/projects/imgn-concept.png',
       '/images/projects/kairav-studio.png',
-      '/images/projects/Landingpage-LaravelBootcampt.png',
+      '/images/projects/bootcamp-landing.png',
     ],
     urlDisplay: 'imgnconsept-katalog.vercel.app',
     liveUrl: 'https://imgnconsept-katalog.vercel.app',
@@ -1055,7 +1379,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: 'kai-sipkp',
-    number: '05',
+    number: '09',
     title: 'KAI-SIPKP: Enterprise Complaint System',
     role: { id: 'Full-Stack Software Engineer', en: 'Full-Stack Software Engineer' },
     period: { id: 'Sep 2026', en: 'Sep 2026' },
@@ -1104,7 +1428,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: 'statprov',
-    number: '06',
+    number: '10',
     title: 'StatProv: Data Provenance Protocol',
     role: { id: 'System Architect & Developer', en: 'System Architect & Developer' },
     period: { id: 'Jun 2026', en: 'Jun 2026' },
